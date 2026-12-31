@@ -1,0 +1,1 @@
+(()=>{const v=[...document.querySelectorAll('.scene')];const f=()=>v.forEach(x=>{const r=x.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*1.6)));x.querySelector('.view').style.setProperty('--p',p.toFixed(3))});addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})()
