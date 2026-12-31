@@ -259,3 +259,5 @@ section.wait .skills-summary,section.wait .marquee-stage{opacity:0;translate:0 5
 .scene:nth-of-type(4) .view::after{background:linear-gradient(transparent 45%,#04060fd9 85%),linear-gradient(90deg,#04060fcc,#04060f66 28%,transparent 45%)}
 }
 @media(max-width:760px){.scene:nth-of-type(3) .bk{object-position:8% 50%}.scene:nth-of-type(4) .bk{object-position:92% 50%}}
+.card>img[alt="BIG SEED Talent Camp 2025"],.card>img[alt="Rabbit Start Quickathon"]{height:auto!important;aspect-ratio:1/1;object-fit:cover!important;object-position:50% 61%}
+.card>img[alt="Rabbit Start Quickathon"]{object-position:50% 80%}
